@@ -1,0 +1,3256 @@
+{
+  "checkpoint": {
+    "day": 11,
+    "time": "1:40 PM",
+    "location": "Cerulean Riverside Festival",
+    "weekday": "Tuesday"
+  },
+  "pokemon": [
+    {
+      "record_id": "GC-001",
+      "nickname": "Blaze",
+      "species": "Charmeleon",
+      "level": 24,
+      "gender": "M",
+      "nature": "Brave",
+      "ability": "Blaze",
+      "moves": [
+        "Scratch",
+        "Ember",
+        "Metal Claw",
+        "Rock Tomb"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": "Charmander",
+      "location": "Party",
+      "accessory": "black sunglasses",
+      "xp": 10208,
+      "next_xp": 11735,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Charmeleon named Blaze, faithful Kanto anime design, black sunglasses, neutral background, no text."
+    },
+    {
+      "record_id": "GC-002",
+      "nickname": "Prima",
+      "species": "Pikachu",
+      "level": 17,
+      "gender": "F",
+      "nature": "Hasty",
+      "ability": "Static",
+      "moves": [
+        "Thunder Shock",
+        "Thunder Wave",
+        "Quick Attack",
+        "Double Team"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Party",
+      "accessory": null,
+      "xp": 4913,
+      "next_xp": 5832,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Pikachu named Prima, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-003",
+      "nickname": "Petey",
+      "species": "Pidgeotto",
+      "level": 18,
+      "gender": "M",
+      "nature": "Timid",
+      "ability": "Keen Eye",
+      "moves": [
+        "Tackle",
+        "Sand Attack",
+        "Gust",
+        "Quick Attack"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 3798,
+      "next_xp": 4575,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Pidgeotto named Petey, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-004",
+      "nickname": "Venus",
+      "species": "Venonat",
+      "level": 11,
+      "gender": "M",
+      "nature": "Timid",
+      "ability": "Compound Eyes",
+      "moves": [
+        "Tackle",
+        "Disable",
+        "Foresight",
+        "Supersonic"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1331,
+      "next_xp": 1728,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Venonat named Venus, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-005",
+      "nickname": "Donald",
+      "species": "Psyduck",
+      "level": 15,
+      "gender": "M",
+      "nature": "Relaxed",
+      "ability": "Cloud Nine",
+      "moves": [
+        "Scratch",
+        "Tail Whip",
+        "Water Gun",
+        "Rock Tomb"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 3375,
+      "next_xp": 4096,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Psyduck named Donald, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-006",
+      "nickname": "Randy",
+      "species": "Rattata",
+      "level": 16,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Guts",
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Quick Attack",
+        "Hyper Fang"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 4096,
+      "next_xp": 4913,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Rattata named Randy, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-007",
+      "nickname": "Muscles",
+      "species": "Mankey",
+      "level": 14,
+      "gender": "M",
+      "nature": "Impish",
+      "ability": "Vital Spirit",
+      "moves": [
+        "Scratch",
+        "Leer",
+        "Low Kick",
+        "Karate Chop"
+      ],
+      "hp_current": null,
+      "hp_max": 39,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": "red headband",
+      "xp": 2744,
+      "next_xp": 3375,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Mankey named Muscles, faithful Kanto anime design, red headband, neutral background, no text."
+    },
+    {
+      "record_id": "GC-008",
+      "nickname": "Doug",
+      "species": "Diglett",
+      "level": 13,
+      "gender": "M",
+      "nature": "Careful",
+      "ability": "Arena Trap",
+      "moves": [
+        "Scratch",
+        "Sand Attack",
+        "Magnitude",
+        "Rock Tomb"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 2197,
+      "next_xp": 2744,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Diglett named Doug, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-009",
+      "nickname": "Sprite",
+      "species": "Spearow",
+      "level": 12,
+      "gender": "F",
+      "nature": "Gentle",
+      "ability": "Keen Eye",
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer",
+        "Fury Attack"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1728,
+      "next_xp": 2197,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Spearow named Sprite, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-010",
+      "nickname": "Onion",
+      "species": "Oddish",
+      "level": 19,
+      "gender": "M",
+      "nature": "Gentle",
+      "ability": "Chlorophyll",
+      "moves": [
+        "Absorb",
+        "PoisonPowder",
+        "Stun Spore",
+        "Sleep Powder"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Party",
+      "accessory": "yellow bandana",
+      "xp": 4575,
+      "next_xp": 5460,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Oddish named Onion, faithful Kanto anime design, yellow bandana, neutral background, no text."
+    },
+    {
+      "record_id": "GC-011",
+      "nickname": "Biggs",
+      "species": "Butterfree",
+      "level": 11,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Compound Eyes",
+      "moves": [
+        "Tackle",
+        "String Shot",
+        "Harden",
+        "Confusion"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": "Metapod",
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1331,
+      "next_xp": 1728,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Butterfree named Biggs, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-012",
+      "nickname": "Wendell",
+      "species": "Beedrill",
+      "level": 11,
+      "gender": "M",
+      "nature": "Hardy",
+      "ability": "Swarm",
+      "moves": [
+        "Poison Sting",
+        "String Shot",
+        "Harden",
+        "Fury Attack"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": "Kakuna",
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1331,
+      "next_xp": 1728,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Beedrill named Wendell, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-013",
+      "nickname": "Queen Nefertiti",
+      "species": "Nidoran♀",
+      "level": 9,
+      "gender": "F",
+      "nature": "Bold",
+      "ability": "Poison Point",
+      "moves": [
+        "Growl",
+        "Scratch",
+        "Tail Whip"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 419,
+      "next_xp": 560,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Nidoran♀ named Queen Nefertiti, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-014",
+      "nickname": "King Nimrod",
+      "species": "Nidoran♂",
+      "level": 8,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Poison Point",
+      "moves": [
+        "Leer",
+        "Peck"
+      ],
+      "hp_current": 26,
+      "hp_max": 26,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 314,
+      "next_xp": 419,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Nidoran♂ named King Nimrod, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-015",
+      "nickname": "Paris",
+      "species": "Paras",
+      "level": 9,
+      "gender": "F",
+      "nature": "Careful",
+      "ability": "Effect Spore",
+      "moves": [
+        "Scratch",
+        "Stun Spore"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 729,
+      "next_xp": 1000,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Paras named Paris, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-016",
+      "nickname": "Vicki",
+      "species": "Vulpix",
+      "level": 8,
+      "gender": "F",
+      "nature": "Gentle",
+      "ability": "Flash Fire",
+      "moves": [
+        "Ember",
+        "Tail Whip",
+        "Quick Attack"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 512,
+      "next_xp": 729,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Vulpix named Vicki, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-017",
+      "nickname": "Krusty",
+      "species": "Krabby",
+      "level": 6,
+      "gender": "M",
+      "nature": "Careful",
+      "ability": "Shell Armor",
+      "moves": [
+        "Bubble",
+        "Leer",
+        "Harden"
+      ],
+      "hp_current": 20,
+      "hp_max": 20,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 216,
+      "next_xp": 343,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Krabby named Krusty, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-018",
+      "nickname": "Orion",
+      "species": "Staryu",
+      "level": 14,
+      "gender": "genderless",
+      "nature": "Jolly",
+      "ability": "Natural Cure",
+      "moves": [
+        "Tackle",
+        "Water Gun",
+        "Rapid Spin",
+        "Recover"
+      ],
+      "hp_current": null,
+      "hp_max": 38,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": "blue wristband",
+      "xp": 2744,
+      "next_xp": 3375,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Staryu named Orion, faithful Kanto anime design, blue wristband, neutral background, no text."
+    },
+    {
+      "record_id": "GC-019",
+      "nickname": null,
+      "species": "Sandshrew",
+      "level": 5,
+      "gender": "M",
+      "nature": "Gentle",
+      "ability": "Sand Veil",
+      "moves": [
+        "Scratch",
+        "Defense Curl",
+        "Sand Attack"
+      ],
+      "hp_current": 12,
+      "hp_max": 19,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 125,
+      "next_xp": 216,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Sandshrew named None, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-020",
+      "nickname": null,
+      "species": "Sandshrew",
+      "level": 6,
+      "gender": "F",
+      "nature": "Impish",
+      "ability": "Sand Veil",
+      "moves": [
+        "Scratch",
+        "Defense Curl",
+        "Sand Attack"
+      ],
+      "hp_current": 21,
+      "hp_max": 21,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 216,
+      "next_xp": 343,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Sandshrew named None, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-021",
+      "nickname": "Captain",
+      "species": "Kingler",
+      "level": 23,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Hyper Cutter",
+      "moves": [
+        "Bubble",
+        "Vice Grip",
+        "Leer",
+        "Harden"
+      ],
+      "hp_current": 60,
+      "hp_max": 60,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": "captain hat",
+      "xp": 12167,
+      "next_xp": 13824,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Kingler named Captain, faithful Kanto anime design, captain hat, neutral background, no text."
+    },
+    {
+      "record_id": "GC-022",
+      "nickname": null,
+      "species": "Horsea",
+      "level": 9,
+      "gender": "F",
+      "nature": "Timid",
+      "ability": "Swift Swim",
+      "moves": [
+        "Bubble",
+        "Smokescreen",
+        "Leer"
+      ],
+      "hp_current": 23,
+      "hp_max": 23,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 729,
+      "next_xp": 1000,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Horsea named None, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-023",
+      "nickname": "Nazir",
+      "species": "Nidorino",
+      "level": 18,
+      "gender": "M",
+      "nature": "Bold",
+      "ability": "Poison Point",
+      "moves": [
+        "Peck",
+        "Focus Energy",
+        "Double Kick",
+        "Poison Sting"
+      ],
+      "hp_current": 49,
+      "hp_max": 49,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": "gold chain",
+      "xp": 3798,
+      "next_xp": 4575,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Nidorino named Nazir, faithful Kanto anime design, gold chain, neutral background, no text."
+    },
+    {
+      "record_id": "GC-024",
+      "nickname": "Evan",
+      "species": "Ekans",
+      "level": 10,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Intimidate",
+      "moves": [
+        "Wrap",
+        "Leer",
+        "Poison Sting"
+      ],
+      "hp_current": 29,
+      "hp_max": 29,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1000,
+      "next_xp": 1331,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Ekans named Evan, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-025",
+      "nickname": "Ryan",
+      "species": "Rhyhorn",
+      "level": 21,
+      "gender": "M",
+      "nature": "Brave",
+      "ability": "Rock Head",
+      "moves": [
+        "Horn Attack",
+        "Stomp",
+        "Fury Attack",
+        "Rock Tomb"
+      ],
+      "hp_current": 65,
+      "hp_max": 65,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 11576,
+      "next_xp": 13310,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Rhyhorn named Ryan, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-026",
+      "nickname": "Honey",
+      "species": "Meowth",
+      "level": 8,
+      "gender": "M",
+      "nature": "Hasty",
+      "ability": "Pickup",
+      "moves": [
+        "Scratch",
+        "Growl"
+      ],
+      "hp_current": 22,
+      "hp_max": 22,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 512,
+      "next_xp": 729,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Meowth named Honey, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-027",
+      "nickname": "Mickey",
+      "species": "Meowth",
+      "level": 9,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Pickup",
+      "moves": [
+        "Scratch",
+        "Growl",
+        "Bite"
+      ],
+      "hp_current": 26,
+      "hp_max": 26,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 729,
+      "next_xp": 1000,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Meowth named Mickey, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-028",
+      "nickname": "Princess",
+      "species": "Persian",
+      "level": 24,
+      "gender": "F",
+      "nature": "Calm",
+      "ability": "Limber",
+      "moves": [
+        "Scratch",
+        "Growl",
+        "Bite",
+        "Pay Day"
+      ],
+      "hp_current": 72,
+      "hp_max": 72,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 13824,
+      "next_xp": 15625,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Persian named Princess, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-029",
+      "nickname": "Pine",
+      "species": "Pinsir",
+      "level": 20,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Hyper Cutter",
+      "moves": [
+        "Vice Grip",
+        "Focus Energy",
+        "Bind",
+        "Seismic Toss"
+      ],
+      "hp_current": 55,
+      "hp_max": 55,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 10000,
+      "next_xp": 11576,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Pinsir named Pine, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-030",
+      "nickname": "Jenny",
+      "species": "Jigglypuff",
+      "level": 10,
+      "gender": "F",
+      "nature": "Sassy",
+      "ability": "Cute Charm",
+      "moves": [
+        "Sing",
+        "Defense Curl",
+        "Pound"
+      ],
+      "hp_current": 42,
+      "hp_max": 42,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 800,
+      "next_xp": 1064,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Jigglypuff named Jenny, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-031",
+      "nickname": "Buster",
+      "species": "Cubone",
+      "level": 13,
+      "gender": "M",
+      "nature": "Careful",
+      "ability": "Rock Head",
+      "moves": [
+        "Growl",
+        "Tail Whip",
+        "Bone Club"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 2197,
+      "next_xp": 2744,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Cubone named Buster, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-032",
+      "nickname": "Unnamed Sandshrew C",
+      "species": "Sandshrew",
+      "level": 11,
+      "gender": "F",
+      "nature": "Calm",
+      "ability": "Sand Veil",
+      "moves": [
+        "Scratch",
+        "Defense Curl",
+        "Sand Attack",
+        "Poison Sting"
+      ],
+      "hp_current": 35,
+      "hp_max": 35,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1331,
+      "next_xp": 1728,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Sandshrew named Unnamed Sandshrew C, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-033",
+      "nickname": "Nimrod",
+      "species": "Nidoran♂",
+      "level": 7,
+      "gender": "M",
+      "nature": "Naughty",
+      "ability": "Poison Point",
+      "moves": [
+        "Leer",
+        "Peck",
+        "Focus Energy"
+      ],
+      "hp_current": 24,
+      "hp_max": 24,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 236,
+      "next_xp": 314,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Nidoran♂ named Nimrod, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-034",
+      "nickname": "Kronk",
+      "species": "Kabuto",
+      "level": 11,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "moves": [
+        "Scratch",
+        "Harden",
+        "Absorb"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1331,
+      "next_xp": 1728,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Kabuto named Kronk, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-035",
+      "nickname": "Omega",
+      "species": "Omanyte",
+      "level": 8,
+      "gender": "F",
+      "nature": "Calm",
+      "ability": "Shell Armor",
+      "moves": [
+        "Constrict",
+        "Withdraw"
+      ],
+      "hp_current": 26,
+      "hp_max": 26,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 512,
+      "next_xp": 729,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Omanyte named Omega, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-036",
+      "nickname": "Abby",
+      "species": "Abra",
+      "level": 13,
+      "gender": "F",
+      "nature": "Naughty",
+      "ability": "Synchronize",
+      "moves": [
+        "Teleport"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Party",
+      "accessory": "Golden focusing circlet",
+      "xp": 1261,
+      "next_xp": 1612,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Abra named Abby, faithful Kanto anime design, Golden focusing circlet, neutral background, no text."
+    },
+    {
+      "record_id": "GC-037",
+      "nickname": "Lana",
+      "species": "Lapras",
+      "level": 18,
+      "gender": "F",
+      "nature": "Gentle",
+      "ability": "Water Absorb",
+      "moves": [
+        "Water Gun",
+        "Growl",
+        "Sing",
+        "Mist"
+      ],
+      "hp_current": null,
+      "hp_max": 68,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 7290,
+      "next_xp": 8573,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Lapras named Lana, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-038",
+      "nickname": "Aric",
+      "species": "Aerodactyl",
+      "level": 11,
+      "gender": "M",
+      "nature": "Hasty",
+      "ability": "Rock Head",
+      "moves": [
+        "Wing Attack",
+        "Agility",
+        "Rock Tomb"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Party",
+      "accessory": null,
+      "xp": 1945,
+      "next_xp": 2160,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Aerodactyl named Aric, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-039",
+      "nickname": "Kiki",
+      "species": "Kabuto",
+      "level": 6,
+      "gender": "F",
+      "nature": "Timid",
+      "ability": "Battle Armor",
+      "moves": [
+        "Scratch",
+        "Harden"
+      ],
+      "hp_current": 20,
+      "hp_max": 20,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 216,
+      "next_xp": 343,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Kabuto named Kiki, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-040",
+      "nickname": "Oliver",
+      "species": "Omanyte",
+      "level": 5,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Swift Swim",
+      "moves": [
+        "Constrict",
+        "Withdraw"
+      ],
+      "hp_current": 21,
+      "hp_max": 21,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 125,
+      "next_xp": 216,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Omanyte named Oliver, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-041",
+      "nickname": "Skyler",
+      "species": "Scyther",
+      "level": 23,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Swarm",
+      "moves": [
+        "Quick Attack",
+        "Leer",
+        "Focus Energy",
+        "Pursuit"
+      ],
+      "hp_current": 73,
+      "hp_max": 73,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 12167,
+      "next_xp": 13824,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Scyther named Skyler, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-042",
+      "nickname": "Millie",
+      "species": "Machop",
+      "level": 18,
+      "gender": "F",
+      "nature": "Brave",
+      "ability": "Guts",
+      "moves": [
+        "Brick Break",
+        "Low Kick",
+        "Leer",
+        "Focus Energy"
+      ],
+      "hp_current": 51,
+      "hp_max": 51,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Party",
+      "accessory": null,
+      "xp": 3798,
+      "next_xp": 4575,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Machop named Millie, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-043",
+      "nickname": "Little Greg",
+      "species": "Growlithe",
+      "level": 16,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Flash Fire",
+      "moves": [
+        "Bite",
+        "Roar",
+        "Ember"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 5120,
+      "next_xp": 6141,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Growlithe named Little Greg, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-044",
+      "nickname": "Nova",
+      "species": "Eevee",
+      "level": 4,
+      "gender": "F",
+      "nature": "Bold",
+      "ability": "Run Away",
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Helping Hand"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 64,
+      "next_xp": 125,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Eevee named Nova, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-045",
+      "nickname": "Richard",
+      "species": "Raticate",
+      "level": 21,
+      "gender": "M",
+      "nature": "Adamant",
+      "ability": "Run Away",
+      "moves": [
+        "Quick Attack",
+        "Hyper Fang",
+        "Bite",
+        "Tail Whip"
+      ],
+      "hp_current": null,
+      "hp_max": 58,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 9261,
+      "next_xp": 10648,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Raticate named Richard, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-046",
+      "nickname": "Truce",
+      "species": "Fearow",
+      "level": 20,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Keen Eye",
+      "moves": [
+        "Peck",
+        "Growl",
+        "Leer",
+        "Fury Attack"
+      ],
+      "hp_current": null,
+      "hp_max": 59,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 8000,
+      "next_xp": 9261,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Fearow named Truce, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-047",
+      "nickname": "Fire Biscuit",
+      "species": "Ponyta",
+      "level": 16,
+      "gender": "F",
+      "nature": "Jolly",
+      "ability": "Run Away",
+      "moves": [
+        "Tackle",
+        "Growl",
+        "Tail Whip",
+        "Ember"
+      ],
+      "hp_current": null,
+      "hp_max": 44,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 4096,
+      "next_xp": 4913,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Ponyta named Fire Biscuit, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-048",
+      "nickname": "Grover",
+      "species": "Graveler",
+      "level": 25,
+      "gender": "M",
+      "nature": "Relaxed",
+      "ability": "Rock Head",
+      "moves": [
+        "Rock Throw",
+        "Magnitude",
+        "Selfdestruct",
+        "Harden"
+      ],
+      "hp_current": null,
+      "hp_max": 66,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 11735,
+      "next_xp": 13411,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Graveler named Grover, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-049",
+      "nickname": "Cleo",
+      "species": "Clefairy",
+      "level": 12,
+      "gender": "F",
+      "nature": "Calm",
+      "ability": "Cute Charm",
+      "moves": [
+        "Pound",
+        "Growl",
+        "Encore",
+        "Sing"
+      ],
+      "hp_current": null,
+      "hp_max": 40,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1382,
+      "next_xp": 1757,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Clefairy named Cleo, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-050",
+      "nickname": "Rocco",
+      "species": "Geodude",
+      "level": 14,
+      "gender": "M",
+      "nature": "Impish",
+      "ability": "Sturdy",
+      "moves": [
+        "Tackle",
+        "Defense Curl",
+        "Mud Sport",
+        "Rock Throw"
+      ],
+      "hp_current": 0,
+      "hp_max": 37,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1612,
+      "next_xp": 2035,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Geodude named Rocco, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-051",
+      "nickname": "Zoe",
+      "species": "Zubat",
+      "level": 13,
+      "gender": "F",
+      "nature": "Timid",
+      "ability": "Inner Focus",
+      "moves": [
+        "Leech Life",
+        "Supersonic",
+        "Astonish",
+        "Bite"
+      ],
+      "hp_current": 5,
+      "hp_max": 35,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 2197,
+      "next_xp": 2744,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Zubat named Zoe, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-052",
+      "nickname": "Derek",
+      "species": "Dratini",
+      "level": 16,
+      "gender": "M",
+      "nature": "Timid",
+      "ability": "Shed Skin",
+      "moves": [
+        "Wrap",
+        "Leer",
+        "Thunder Wave",
+        "Twister"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": 100,
+      "evolved_from": null,
+      "location": "Hawthorne Farm",
+      "accessory": null,
+      "xp": 5120,
+      "next_xp": 6141,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Dratini named Derek, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-053",
+      "nickname": "Fifi",
+      "species": "Eevee",
+      "level": 12,
+      "gender": "F",
+      "nature": "Gentle",
+      "ability": "Run Away",
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Helping Hand",
+        "Sand Attack"
+      ],
+      "hp_current": 35,
+      "hp_max": 35,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 1728,
+      "next_xp": 2197,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Eevee named Fifi, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-054",
+      "nickname": "Quacko",
+      "species": "Farfetch’d",
+      "level": 15,
+      "gender": "M",
+      "nature": "Brave",
+      "ability": "Inner Focus",
+      "moves": [
+        "Peck",
+        "Sand Attack",
+        "Leer",
+        "Fury Attack"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 3375,
+      "next_xp": 4096,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Farfetch’d named Quacko, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-055",
+      "nickname": "Shelly",
+      "species": "Shellder",
+      "level": 14,
+      "gender": "F",
+      "nature": "Calm",
+      "ability": "Shell Armor",
+      "moves": [
+        "Tackle",
+        "Withdraw",
+        "Supersonic",
+        "Icicle Spear"
+      ],
+      "hp_current": 5,
+      "hp_max": 34,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 2744,
+      "next_xp": 3375,
+      "pp": {},
+      "status": "Medical hold",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Shellder named Shelly, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-056",
+      "nickname": "Seabertie",
+      "species": "Seel",
+      "level": 20,
+      "gender": "F",
+      "nature": "Jolly",
+      "ability": "Thick Fat",
+      "moves": [
+        "Headbutt",
+        "Growl",
+        "Aurora Beam",
+        "Rest"
+      ],
+      "hp_current": 58,
+      "hp_max": 58,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 8000,
+      "next_xp": 9261,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Seel named Seabertie, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-057",
+      "nickname": "Dr. Eggman",
+      "species": "Exeggcute",
+      "level": 17,
+      "gender": null,
+      "nature": null,
+      "ability": null,
+      "moves": [
+        "Barrage",
+        "Hypnosis",
+        "Uproar",
+        "Reflect"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": null,
+      "next_xp": null,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Exeggcute named Dr. Eggman, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-058",
+      "nickname": "Larry",
+      "species": "Lickitung",
+      "level": 18,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Own Tempo",
+      "moves": [
+        "Lick",
+        "Supersonic",
+        "Defense Curl",
+        "Knock Off"
+      ],
+      "hp_current": 58,
+      "hp_max": 58,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": null,
+      "next_xp": null,
+      "pp": {},
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Lickitung named Larry, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    },
+    {
+      "record_id": "GC-059",
+      "nickname": "Crush",
+      "species": "Squirtle",
+      "level": 7,
+      "gender": "M",
+      "nature": "Jolly",
+      "ability": "Torrent",
+      "moves": [
+        "Tackle",
+        "Tail Whip",
+        "Water Gun"
+      ],
+      "hp_current": null,
+      "hp_max": null,
+      "hp_percent": null,
+      "evolved_from": null,
+      "location": "Oak’s Ranch",
+      "accessory": null,
+      "xp": 236,
+      "next_xp": 314,
+      "pp": {
+        "Tackle": 35,
+        "Tail Whip": 30,
+        "Water Gun": 25
+      },
+      "status": "Unrecorded",
+      "development_events": [],
+      "training_sessions": 0,
+      "milestone_reviews": 0,
+      "portrait_prompt": "Individual Squirtle named Crush, faithful Kanto anime design, no specified accessory, neutral background, no text."
+    }
+  ],
+  "dex": [
+    {
+      "dex": 1,
+      "species": "Bulbasaur",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 2,
+      "species": "Ivysaur",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 3,
+      "species": "Venusaur",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 4,
+      "species": "Charmander",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-001"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 5,
+      "species": "Charmeleon",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-001"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 6,
+      "species": "Charizard",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 7,
+      "species": "Squirtle",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-059"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 8,
+      "species": "Wartortle",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 9,
+      "species": "Blastoise",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 10,
+      "species": "Caterpie",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-011"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 11,
+      "species": "Metapod",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-011"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 12,
+      "species": "Butterfree",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-011"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 13,
+      "species": "Weedle",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-012"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 14,
+      "species": "Kakuna",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-012"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 15,
+      "species": "Beedrill",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-012"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 16,
+      "species": "Pidgey",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [
+        "GC-003"
+      ],
+      "first_documented_day": null
+    },
+    {
+      "dex": 17,
+      "species": "Pidgeotto",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-003"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 18,
+      "species": "Pidgeot",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 19,
+      "species": "Rattata",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-006"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 20,
+      "species": "Raticate",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-045"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 8
+    },
+    {
+      "dex": 21,
+      "species": "Spearow",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-009"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 22,
+      "species": "Fearow",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-046"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 7
+    },
+    {
+      "dex": 23,
+      "species": "Ekans",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-024"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 24,
+      "species": "Arbok",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 25,
+      "species": "Pikachu",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-002"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 26,
+      "species": "Raichu",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 27,
+      "species": "Sandshrew",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-019",
+        "GC-020",
+        "GC-032"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 28,
+      "species": "Sandslash",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 29,
+      "species": "Nidoran♀",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-013"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 30,
+      "species": "Nidorina",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 31,
+      "species": "Nidoqueen",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 32,
+      "species": "Nidoran♂",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-014",
+        "GC-033"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 33,
+      "species": "Nidorino",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-023"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 34,
+      "species": "Nidoking",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 35,
+      "species": "Clefairy",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-049"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 36,
+      "species": "Clefable",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 37,
+      "species": "Vulpix",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-016"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 38,
+      "species": "Ninetales",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 39,
+      "species": "Jigglypuff",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-030"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 40,
+      "species": "Wigglytuff",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 41,
+      "species": "Zubat",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-051"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 42,
+      "species": "Golbat",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 43,
+      "species": "Oddish",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-010"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 44,
+      "species": "Gloom",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 45,
+      "species": "Vileplume",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 46,
+      "species": "Paras",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-015"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 47,
+      "species": "Parasect",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 48,
+      "species": "Venonat",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-004"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 49,
+      "species": "Venomoth",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 50,
+      "species": "Diglett",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-008"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 51,
+      "species": "Dugtrio",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 52,
+      "species": "Meowth",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-026",
+        "GC-027"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 53,
+      "species": "Persian",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-028"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 54,
+      "species": "Psyduck",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-005"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 55,
+      "species": "Golduck",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 7
+    },
+    {
+      "dex": 56,
+      "species": "Mankey",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-007"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 57,
+      "species": "Primeape",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 58,
+      "species": "Growlithe",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-043"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 59,
+      "species": "Arcanine",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 60,
+      "species": "Poliwag",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 61,
+      "species": "Poliwhirl",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 62,
+      "species": "Poliwrath",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 63,
+      "species": "Abra",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-036"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 64,
+      "species": "Kadabra",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 65,
+      "species": "Alakazam",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 66,
+      "species": "Machop",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-042"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 67,
+      "species": "Machoke",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 68,
+      "species": "Machamp",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 69,
+      "species": "Bellsprout",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 70,
+      "species": "Weepinbell",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 71,
+      "species": "Victreebel",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 72,
+      "species": "Tentacool",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 73,
+      "species": "Tentacruel",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 74,
+      "species": "Geodude",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-050"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 75,
+      "species": "Graveler",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-048"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 76,
+      "species": "Golem",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 77,
+      "species": "Ponyta",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-047"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 78,
+      "species": "Rapidash",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 79,
+      "species": "Slowpoke",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 80,
+      "species": "Slowbro",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 81,
+      "species": "Magnemite",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 82,
+      "species": "Magneton",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 83,
+      "species": "Farfetch’d",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-054"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 84,
+      "species": "Doduo",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 85,
+      "species": "Dodrio",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 86,
+      "species": "Seel",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-056"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 87,
+      "species": "Dewgong",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 88,
+      "species": "Grimer",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 89,
+      "species": "Muk",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 90,
+      "species": "Shellder",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-055"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 91,
+      "species": "Cloyster",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 92,
+      "species": "Gastly",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 93,
+      "species": "Haunter",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 94,
+      "species": "Gengar",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 95,
+      "species": "Onix",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 5
+    },
+    {
+      "dex": 96,
+      "species": "Drowzee",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 97,
+      "species": "Hypno",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 98,
+      "species": "Krabby",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-017"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 99,
+      "species": "Kingler",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-021"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 100,
+      "species": "Voltorb",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 101,
+      "species": "Electrode",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 102,
+      "species": "Exeggcute",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-057"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 103,
+      "species": "Exeggutor",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 104,
+      "species": "Cubone",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-031"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 105,
+      "species": "Marowak",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 106,
+      "species": "Hitmonlee",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 107,
+      "species": "Hitmonchan",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 108,
+      "species": "Lickitung",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-058"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 109,
+      "species": "Koffing",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 9
+    },
+    {
+      "dex": 110,
+      "species": "Weezing",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 111,
+      "species": "Rhyhorn",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-025"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 112,
+      "species": "Rhydon",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 4
+    },
+    {
+      "dex": 113,
+      "species": "Chansey",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 114,
+      "species": "Tangela",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 115,
+      "species": "Kangaskhan",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 116,
+      "species": "Horsea",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-022"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 117,
+      "species": "Seadra",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 118,
+      "species": "Goldeen",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 119,
+      "species": "Seaking",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 120,
+      "species": "Staryu",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-018"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 3
+    },
+    {
+      "dex": 121,
+      "species": "Starmie",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 122,
+      "species": "Mr. Mime",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 123,
+      "species": "Scyther",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-041"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 7
+    },
+    {
+      "dex": 124,
+      "species": "Jynx",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 125,
+      "species": "Electabuzz",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 126,
+      "species": "Magmar",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 127,
+      "species": "Pinsir",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-029"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 128,
+      "species": "Tauros",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 129,
+      "species": "Magikarp",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 130,
+      "species": "Gyarados",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 131,
+      "species": "Lapras",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-037"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 132,
+      "species": "Ditto",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 11
+    },
+    {
+      "dex": 133,
+      "species": "Eevee",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-044",
+        "GC-053"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 7
+    },
+    {
+      "dex": 134,
+      "species": "Vaporeon",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 135,
+      "species": "Jolteon",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 136,
+      "species": "Flareon",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 137,
+      "species": "Porygon",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 138,
+      "species": "Omanyte",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-035",
+        "GC-040"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 139,
+      "species": "Omastar",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 140,
+      "species": "Kabuto",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-034",
+        "GC-039"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 141,
+      "species": "Kabutops",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 6
+    },
+    {
+      "dex": 142,
+      "species": "Aerodactyl",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-038"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 7
+    },
+    {
+      "dex": 143,
+      "species": "Snorlax",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 144,
+      "species": "Articuno",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 145,
+      "species": "Zapdos",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 146,
+      "species": "Moltres",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 147,
+      "species": "Dratini",
+      "documented": true,
+      "current_individual_ids": [
+        "GC-052"
+      ],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 148,
+      "species": "Dragonair",
+      "documented": true,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": 10
+    },
+    {
+      "dex": 149,
+      "species": "Dragonite",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 150,
+      "species": "Mewtwo",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    },
+    {
+      "dex": 151,
+      "species": "Mew",
+      "documented": false,
+      "current_individual_ids": [],
+      "historical_form_ids": [],
+      "first_documented_day": null
+    }
+  ],
+  "inventory": {
+    "antidotes": 0,
+    "big_mushroom": 1,
+    "boulder_badge": 1,
+    "daisy_route_1_field_map": 1,
+    "donald_blue_pebble": 1,
+    "emergency_pokemon_first_aid_kit": 1,
+    "escape_rope": 1,
+    "great_balls": 5,
+    "homemade_berry_biscuits": 3,
+    "insulated_nursery_formula_bottle": 1,
+    "krusty_white_pink_shell_at_ranch": 1,
+    "leaf_stones": 2,
+    "money_pokedollars": 25868,
+    "moon_stone": 2,
+    "nugget": 1,
+    "oran_berries": 3,
+    "paralyze_heals": 1,
+    "personal_reserve_pokedollars": 10000,
+    "potions": 0,
+    "premier_balls": 0,
+    "psychic_focusing_crystals": 2,
+    "sandshrew_carrot_gift": 1,
+    "sharp_beak": 1,
+    "ss_ticket": 1,
+    "standard_pokeballs": 6,
+    "tm39_rock_tomb": 1,
+    "unidentified_banded_stones": 0,
+    "water_stone": 1
+  },
+  "leaderboard": {
+    "Cassidy Vale": 59,
+    "Elliot Finch": 49,
+    "Julian Cross": 53,
+    "Maya Torres": 62,
+    "Nick Long": 100
+  },
+  "phase": "Open Frontier",
+  "locations": [
+    {
+      "name": "Pallet Town",
+      "description": "Starting point",
+      "x": 70,
+      "y": 420
+    },
+    {
+      "name": "Route 1",
+      "description": "Creek and woodland expeditions",
+      "x": 70,
+      "y": 350
+    },
+    {
+      "name": "Viridian City",
+      "description": "Early journey",
+      "x": 70,
+      "y": 280
+    },
+    {
+      "name": "Viridian Forest",
+      "description": "Woodland exploration",
+      "x": 70,
+      "y": 210
+    },
+    {
+      "name": "Pewter City",
+      "description": "Boulder Badge and fossil research",
+      "x": 70,
+      "y": 125
+    },
+    {
+      "name": "Route 3",
+      "description": "Training and exploration",
+      "x": 170,
+      "y": 125
+    },
+    {
+      "name": "Mt. Moon",
+      "description": "Nightlight expedition",
+      "x": 260,
+      "y": 125
+    },
+    {
+      "name": "Route 4",
+      "description": "Journey toward Cerulean",
+      "x": 350,
+      "y": 125
+    },
+    {
+      "name": "Cerulean City",
+      "description": "Current regional base",
+      "x": 440,
+      "y": 125
+    },
+    {
+      "name": "Route 24",
+      "description": "Riverside exploration",
+      "x": 440,
+      "y": 45
+    },
+    {
+      "name": "Route 5",
+      "description": "Hawthorne Farm and Day Care",
+      "x": 440,
+      "y": 230
+    }
+  ],
+  "journal": [
+    {
+      "day": 4,
+      "title": "Alden field survey",
+      "description": "R7 voluntarily returned to Dr. Alden’s original ball; R7 is not Nick’s owned Pokémon."
+    },
+    {
+      "day": 5,
+      "title": "Boulder Badge",
+      "description": "Nick defeated Brock and earned his first badge."
+    },
+    {
+      "day": 6,
+      "title": "Fossil expedition",
+      "description": "The fossil project earned eight expedition points."
+    },
+    {
+      "day": 9,
+      "title": "Forgotten Valley",
+      "description": "Truce and Fire Biscuit joined the team."
+    },
+    {
+      "day": 10,
+      "title": "Woodland discoveries",
+      "description": "Dr Eggman and Larry joined the roster."
+    },
+    {
+      "day": 11,
+      "title": "Day Care reunion",
+      "description": "The rescued mother Kangaskhan reunited with her young."
+    },
+    {
+      "day": 11,
+      "description": "Nick accepted exhibition reservation; first to 100 announced with ₽20,000 prize.",
+      "title": "Century Club announced"
+    },
+    {
+      "day": 11,
+      "description": "Crush voluntarily joined after saying goodbye to Bubbles; Maya witnessed. Gordon identified Ben’s lost ball; disposition not confirmed.",
+      "title": "Crush joins"
+    },
+    {
+      "day": 11,
+      "description": "Nick offered Doduo one biscuit; helped untangle Tangela.",
+      "title": "Rosie’s caravan"
+    },
+    {
+      "day": 11,
+      "description": "Nick reached 100 documented species; Maya celebrated, Cassidy acknowledged dinner wager. Prize not yet confirmed.",
+      "title": "100 species"
+    },
+    {
+      "day": 11,
+      "description": "Nick registered Prima, Onion and Aric; Cassidy gave Nick strawberry ice cream.",
+      "title": "Exhibition registration"
+    },
+    {
+      "day": 11,
+      "description": "Nurse assessed Prima, Onion and Aric; no existing medical hold, exact HP still pending. Falkner offered aerial training and Nick accepted. Battle not started.",
+      "title": "Falkner meets Aric"
+    }
+  ],
+  "broadcasts": [
+    {
+      "title": "Opening Sprint results",
+      "day": 2,
+      "description": "Nick Long wins with 25 documented species.",
+      "standings": {
+        "Nick Long": 25,
+        "Julian Cross": 21,
+        "Cassidy Vale": 18,
+        "Maya Torres": 14,
+        "Elliot Finch": 12
+      },
+      "unit": "species",
+      "prize": 10000
+    },
+    {
+      "title": "Pewter Expedition finale",
+      "day": 8,
+      "description": "Nick Long wins the expedition with 80 points.",
+      "standings": {
+        "Nick Long": 80,
+        "Maya Torres": 76,
+        "Cassidy Vale": 69,
+        "Elliot Finch": 58,
+        "Julian Cross": 49
+      },
+      "unit": "event points",
+      "prize": 25000,
+      "awards": {
+        "Viridian Forest Canopy Survey": 8,
+        "Pewter City Fossil Project": 8,
+        "Mt. Moon Nightlight Phenomenon": 8
+      }
+    },
+    {
+      "day": 11,
+      "description": "First to 100 personally verified species; ₽20,000 prize announced.",
+      "title": "Century Club challenge"
+    }
+  ],
+  "appointments": [
+    {
+      "day": 11,
+      "time": "2:00 PM",
+      "title": "Exhibition against Falkner"
+    },
+    {
+      "day": 11,
+      "time": "7:00 PM",
+      "title": "Dinner and ice cream with Amelia"
+    },
+    {
+      "day": 12,
+      "time": "9:00 AM",
+      "title": "Aric aerial training with Falkner at Nugget Bridge"
+    },
+    {
+      "day": 11,
+      "title": "Kangaskhan egg hatch window Days 11–13"
+    }
+  ]
+}
