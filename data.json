@@ -1,7 +1,7 @@
 {
   "checkpoint": {
     "day": 11,
-    "time": "1:40 PM",
+    "time": "5:45 PM",
     "location": "Cerulean Riverside Festival",
     "weekday": "Tuesday"
   },
@@ -49,16 +49,21 @@
         "Quick Attack",
         "Double Team"
       ],
-      "hp_current": null,
-      "hp_max": null,
+      "hp_current": 41,
+      "hp_max": 41,
       "hp_percent": 100,
       "evolved_from": null,
-      "location": "Party",
+      "location": "Oak’s Ranch",
       "accessory": null,
       "xp": 4913,
       "next_xp": 5832,
-      "pp": {},
-      "status": "Unrecorded",
+      "pp": {
+        "Double Team": 15,
+        "Quick Attack": 30,
+        "Thunder Shock": 30,
+        "Thunder Wave": 20
+      },
+      "status": "none",
       "development_events": [],
       "training_sessions": 0,
       "milestone_reviews": 0,
@@ -281,16 +286,21 @@
         "Stun Spore",
         "Sleep Powder"
       ],
-      "hp_current": null,
-      "hp_max": null,
+      "hp_current": 48,
+      "hp_max": 48,
       "hp_percent": 100,
       "evolved_from": null,
-      "location": "Party",
+      "location": "Oak’s Ranch",
       "accessory": "yellow bandana",
       "xp": 4575,
       "next_xp": 5460,
-      "pp": {},
-      "status": "Unrecorded",
+      "pp": {
+        "Absorb": 20,
+        "PoisonPowder": 35,
+        "Sleep Powder": 15,
+        "Stun Spore": 30
+      },
+      "status": "none",
       "development_events": [],
       "training_sessions": 0,
       "milestone_reviews": 0,
@@ -510,7 +520,7 @@
       "hp_max": 38,
       "hp_percent": null,
       "evolved_from": null,
-      "location": "Oak’s Ranch",
+      "location": "Party",
       "accessory": "blue wristband",
       "xp": 2744,
       "next_xp": 3375,
@@ -793,7 +803,7 @@
       "hp_max": 72,
       "hp_percent": null,
       "evolved_from": null,
-      "location": "Oak’s Ranch",
+      "location": "Party",
       "accessory": null,
       "xp": 13824,
       "next_xp": 15625,
@@ -1060,7 +1070,7 @@
       "record_id": "GC-038",
       "nickname": "Aric",
       "species": "Aerodactyl",
-      "level": 11,
+      "level": 13,
       "gender": "M",
       "nature": "Hasty",
       "ability": "Rock Head",
@@ -1069,16 +1079,20 @@
         "Agility",
         "Rock Tomb"
       ],
-      "hp_current": null,
-      "hp_max": null,
+      "hp_current": 45,
+      "hp_max": 45,
       "hp_percent": 100,
       "evolved_from": null,
-      "location": "Party",
+      "location": "Oak’s Ranch",
       "accessory": null,
-      "xp": 1945,
-      "next_xp": 2160,
-      "pp": {},
-      "status": "Unrecorded",
+      "xp": 3074,
+      "next_xp": 3430,
+      "pp": {
+        "Agility": 30,
+        "Rock Tomb": 10,
+        "Wing Attack": 35
+      },
+      "status": "none",
       "development_events": [],
       "training_sessions": 0,
       "milestone_reviews": 0,
@@ -1299,7 +1313,7 @@
       "hp_max": 59,
       "hp_percent": null,
       "evolved_from": null,
-      "location": "Hawthorne Farm",
+      "location": "Party",
       "accessory": null,
       "xp": 8000,
       "next_xp": 9261,
@@ -3037,7 +3051,7 @@
     "insulated_nursery_formula_bottle": 1,
     "krusty_white_pink_shell_at_ranch": 1,
     "leaf_stones": 2,
-    "money_pokedollars": 25868,
+    "money_pokedollars": 50868,
     "moon_stone": 2,
     "nugget": 1,
     "oran_berries": 3,
@@ -3190,6 +3204,16 @@
       "day": 11,
       "description": "Nurse assessed Prima, Onion and Aric; no existing medical hold, exact HP still pending. Falkner offered aerial training and Nick accepted. Battle not started.",
       "title": "Falkner meets Aric"
+    },
+    {
+      "day": 11,
+      "description": "Falkner won 3–2; Aric reached level 13; team treated.",
+      "title": "Falkner exhibition"
+    },
+    {
+      "day": 11,
+      "description": "Princess, Orion, Truce and Nick placed first; both festival prizes collected.",
+      "title": "Grand Relay"
     }
   ],
   "broadcasts": [
@@ -3235,11 +3259,6 @@
   "appointments": [
     {
       "day": 11,
-      "time": "2:00 PM",
-      "title": "Exhibition against Falkner"
-    },
-    {
-      "day": 11,
       "time": "7:00 PM",
       "title": "Dinner and ice cream with Amelia"
     },
@@ -3251,6 +3270,10 @@
     {
       "day": 11,
       "title": "Kangaskhan egg hatch window Days 11–13"
+    },
+    {
+      "day": 12,
+      "title": "Maya wears Magikarp costume on broadcast"
     }
   ]
 }
